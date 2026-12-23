@@ -1,0 +1,4 @@
+/parent
+/child
+*.txt
+__pycache__/
