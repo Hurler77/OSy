@@ -1,0 +1,7 @@
+$ cat /proc/mounts | grep /dev/shm
+tmpfs /dev/shm tmpfs rw,nosuid,nodev,relatime,mode=755,uid=1000,gid=1000 0 0
+tmpfs /dev/shm tmpfs rw,nosuid,nodev,relatime,mode=755,uid=1000,gid=1000 0 0
+$ ls -la /dev/shm
+total 0
+drwxr-xr-x 2 agent agent  40 Dec 23 22:43 .
+drwxr-xr-x 4 agent agent 320 Dec 23 22:42 ..

@@ -1,0 +1,23 @@
+Active parents: 8, 9
+$ ls -l /dev/shm
+total 24
+-rw------- 1 agent agent 4112 Dec 23 22:44 os3_8_946a7a4c_m
+-rw------- 1 agent agent 4112 Dec 23 22:44 os3_9_946f78d4_m
+-rw------- 1 agent agent   32 Dec 23 22:44 sem.os3_8_946a7a4c_a
+-rw------- 1 agent agent   32 Dec 23 22:44 sem.os3_8_946a7a4c_q
+-rw------- 1 agent agent   32 Dec 23 22:44 sem.os3_9_946f78d4_a
+-rw------- 1 agent agent   32 Dec 23 22:44 sem.os3_9_946f78d4_q
+Output file: 
+SHM: /os3_8_946a7a4c_m
+REQ: /os3_8_946a7a4c_q
+ACK: /os3_8_946a7a4c_a
+OK
+exit: 0 result: 10
+Output file: 
+SHM: /os3_9_946f78d4_m
+REQ: /os3_9_946f78d4_q
+ACK: /os3_9_946f78d4_a
+OK
+exit: 0 result: 9
+$ ls -l /dev/shm
+total 0

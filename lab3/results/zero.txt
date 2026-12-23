@@ -1,0 +1,10 @@
+$ printf 'result.txt\n20 2\n9 0.0\n100 2\n' | ./parent
+Output file: 
+SHM: /os3_68_fe587b15_m
+REQ: /os3_68_fe587b15_q
+ACK: /os3_68_fe587b15_a
+OK
+Error: division by zero. Both processes stop.
+exit = 2
+$ cat result.txt
+10

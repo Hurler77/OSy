@@ -1,0 +1,22 @@
+python3 test.py
+test_bad_line (__main__.LabTests.test_bad_line) ... ok
+test_concurrent_instances (__main__.LabTests.test_concurrent_instances) ... ok
+test_empty_input (__main__.LabTests.test_empty_input) ... ok
+test_eof_without_newline (__main__.LabTests.test_eof_without_newline) ... ok
+test_exec_error_cleanup (__main__.LabTests.test_exec_error_cleanup) ... ok
+test_float_division (__main__.LabTests.test_float_division) ... ok
+test_many_numbers (__main__.LabTests.test_many_numbers) ... ok
+test_negative_zero (__main__.LabTests.test_negative_zero) ... ok
+test_open_error (__main__.LabTests.test_open_error) ... ok
+test_overflow (__main__.LabTests.test_overflow) ... ok
+test_scientific_notation (__main__.LabTests.test_scientific_notation) ... ok
+test_signal_cleanup (__main__.LabTests.test_signal_cleanup) ... ok
+test_token_crosses_block_boundary (__main__.LabTests.test_token_crosses_block_boundary) ... ok
+test_write_error (__main__.LabTests.test_write_error) ... ok
+test_zero_stops_both (__main__.LabTests.test_zero_stops_both) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.092s
+
+OK
+Concurrent named objects: ['os3_30_bbd09328_m', 'sem.os3_30_bbd09328_a', 'sem.os3_30_bbd09328_q'] ['os3_31_bbe9ed10_m', 'sem.os3_31_bbe9ed10_a', 'sem.os3_31_bbe9ed10_q']
