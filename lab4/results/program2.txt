@@ -1,0 +1,9 @@
+Implementation 1: left rectangles / Leibniz
+Commands: 1 a b e | 2 k | 0 (switch in program2) | EOF
+Result: 1.99711931
+Result: 3.33968258
+Implementation 2: trapezoids / Wallis
+Result: 1.99833369
+Result: 3.00217605
+Implementation 1: left rectangles / Leibniz
+Result: 3.33968258

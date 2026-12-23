@@ -1,0 +1,12 @@
+readelf -d program1 | grep -E 'NEEDED|RUNPATH'
+ 0x0000000000000001 (NEEDED)             Shared library: [libcontracts1.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+readelf -d program2 | grep -E 'NEEDED|RUNPATH'
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+nm -D --defined-only libcontracts1.so
+0000000000001450 T pi
+0000000000001100 T sin_integral
+nm -D --defined-only libcontracts2.so
+00000000000015a0 T pi
+0000000000001100 T sin_integral

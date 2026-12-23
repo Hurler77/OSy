@@ -1,0 +1,6 @@
+Implementation 1: left rectangles / Leibniz
+Commands: 1 a b e | 2 k | 0 (switch in program2) | EOF
+Result: 1.99711931
+Result: 3.33968258
+Error: switching is only available in program2
+Result: 3.33968258

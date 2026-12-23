@@ -1,0 +1,22 @@
+python3 test.py
+test_dynamic_start_failure (__main__.LabTests.test_dynamic_start_failure) ... ok
+test_elf_dependencies (__main__.LabTests.test_elf_dependencies) ... ok
+test_failed_switch_preserves_library (__main__.LabTests.test_failed_switch_preserves_library) ... ok
+test_integral_reference (__main__.LabTests.test_integral_reference) ... ok
+test_integral_zero_length (__main__.LabTests.test_integral_zero_length) ... ok
+test_invalid_commands_continue (__main__.LabTests.test_invalid_commands_continue) ... ok
+test_invalid_contract_arguments (__main__.LabTests.test_invalid_contract_arguments) ... ok
+test_linked_start_failure (__main__.LabTests.test_linked_start_failure) ... ok
+test_long_line_continue (__main__.LabTests.test_long_line_continue) ... ok
+test_missing_symbol_preserves_library (__main__.LabTests.test_missing_symbol_preserves_library) ... ok
+test_pi_convergence (__main__.LabTests.test_pi_convergence) ... ok
+test_pi_formulas (__main__.LabTests.test_pi_formulas) ... ok
+test_program1_cannot_switch (__main__.LabTests.test_program1_cannot_switch) ... ok
+test_program1_linked (__main__.LabTests.test_program1_linked) ... ok
+test_program2_switch_twice (__main__.LabTests.test_program2_switch_twice) ... ok
+test_trapezoid_accuracy (__main__.LabTests.test_trapezoid_accuracy) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.064s
+
+OK

@@ -1,0 +1,6 @@
+        42:	calling init: ./libcontracts1.so
+        42:	calling init: ./libcontracts2.so
+        42:	calling fini: ./libcontracts1.so [0]
+        42:	calling init: ./libcontracts1.so
+        42:	calling fini: ./libcontracts2.so [0]
+        42:	calling fini: ./libcontracts1.so [0]
