@@ -1,0 +1,15 @@
+$ ps -o pid,nlwp,args -p 8
+    PID NLWP COMMAND
+      8   10 ./timsort --size 1000000 --threads 9 --observe 3
+$ ps -T -p 8
+    PID    SPID TTY          TIME CMD
+      8       8 ?        00:00:00 timsort
+      8      10 ?        00:00:00 timsort
+      8      11 ?        00:00:00 timsort
+      8      12 ?        00:00:00 timsort
+      8      13 ?        00:00:00 timsort
+      8      14 ?        00:00:00 timsort
+      8      15 ?        00:00:00 timsort
+      8      16 ?        00:00:00 timsort
+      8      17 ?        00:00:00 timsort
+      8      18 ?        00:00:00 timsort

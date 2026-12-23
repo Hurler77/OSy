@@ -1,0 +1,17 @@
+python3 test.py
+test_already_sorted (__main__.TimSortTests.test_already_sorted) ... ok
+test_bad_input (__main__.TimSortTests.test_bad_input) ... ok
+test_bad_size (__main__.TimSortTests.test_bad_size) ... ok
+test_bad_thread_count (__main__.TimSortTests.test_bad_thread_count) ... ok
+test_boundaries_and_random (__main__.TimSortTests.test_boundaries_and_random) ... ok
+test_equal_values (__main__.TimSortTests.test_equal_values) ... ok
+test_examples (__main__.TimSortTests.test_examples) ... ok
+test_many_threads_small_array (__main__.TimSortTests.test_many_threads_small_array) ... ok
+test_natural_runs_and_gallop (__main__.TimSortTests.test_natural_runs_and_gallop) ... ok
+test_reverse (__main__.TimSortTests.test_reverse) ... ok
+test_single_value (__main__.TimSortTests.test_single_value) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.186s
+
+OK

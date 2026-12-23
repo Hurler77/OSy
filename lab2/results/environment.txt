@@ -1,0 +1,8 @@
+OS: Linux-6.18.64-x86_64-with-glibc2.41
+Logical CPUs available: 9
+model name	: AMD EPYC 9V74 80-Core Processor
+cc (Debian 14.2.0-19) 14.2.0
+Seed: 123456789
+Repeats: 3
+Thread counts: [1, 2, 4, 8, 9, 32, 128, 1024]
+CLOCK_MONOTONIC; timed sorting including pool lifecycle; no observation pause.
