@@ -1,0 +1,254 @@
+2728  execve("./timsort", ["./timsort", "--size", "7", "--threads", "4", "--input", "--print", "--observe", "1"], 0x7ffe4b76d268 /* 112 vars */) = 0
+2728  brk(NULL)                         = 0x560e876f5000
+2728  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f03d70e8000
+2728  access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+2728  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+2728  fstat(3, {st_mode=S_IFREG|0644, st_size=40987, ...}) = 0
+2728  mmap(NULL, 40987, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f03d70dd000
+2728  close(3)                          = 0
+2728  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+2728  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\340\252\2\0\0\0\0\0@\0\0\0\0\0\0\0\20\235!\0\0\0\0\0\0\0\0\0@\08\0\17\0@\0@\0?\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+2728  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\200\266\36\0\0\0\0\0\200\266\36\0\0\0\0\0\200\266\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 840, 64) = 840
+2728  fstat(3, {st_mode=S_IFREG|0755, st_size=2206992, ...}) = 0
+2728  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\200\266\36\0\0\0\0\0\200\266\36\0\0\0\0\0\200\266\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0"..., 840, 64) = 840
+2728  mmap(NULL, 2252176, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f03d6e00000
+2728  mmap(0x7f03d6e28000, 1691648, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7f03d6e28000
+2728  mmap(0x7f03d6fc5000, 319488, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1c5000) = 0x7f03d6fc5000
+2728  mmap(0x7f03d7013000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x212000) = 0x7f03d7013000
+2728  mmap(0x7f03d7019000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f03d7019000
+2728  close(3)                          = 0
+2728  mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f03d70da000
+2728  arch_prctl(ARCH_SET_FS, 0x7f03d70da740) = 0
+2728  set_tid_address(0x7f03d70dad68)   = 2728
+2728  set_robust_list(0x7f03d70daa20, 24) = 0
+2728  rseq(0x7f03d70da680, 0x21, 0, 0x53053053) = 0
+2728  mprotect(0x7f03d7013000, 16384, PROT_READ) = 0
+2728  mprotect(0x560e48d15000, 4096, PROT_READ) = 0
+2728  mprotect(0x7f03d712c000, 8192, PROT_READ) = 0
+2728  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=16384*1024, rlim_max=RLIM64_INFINITY}) = 0
+2728  getrandom("\xe8\x93\x7b\x1f\xf7\x86\x0b\x16", 8, GRND_NONBLOCK) = 8
+2728  munmap(0x7f03d70dd000, 40987)     = 0
+2728  mmap(NULL, 28, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f03d70e7000
+2728  mmap(NULL, 28, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f03d70e6000
+2728  read(0, "9 -1 5 5 0 -2147483648 2147483647\n", 4096) = 34
+2728  mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f03d70e5000
+2728  mmap(NULL, 64, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f03d70e4000
+2728  rt_sigaction(SIGRT_1, {sa_handler=0x7f03d6ea9080, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7f03d6e47dd0}, NULL, 8) = 0
+2728  rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+2728  mmap(NULL, 266240, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f03d7099000
+2728  madvise(0x7f03d7099000, 4096, MADV_GUARD_INSTALL) = 0
+2728  brk(NULL)                         = 0x560e876f5000
+2728  brk(0x560e87716000)               = 0x560e87716000
+2728  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+2728  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f03d70d9ce8, parent_tid=0x7f03d70d9990, exit_signal=0, stack=0x7f03d7099000, stack_size=0x3ff80, tls=0x7f03d70d96c0} => {parent_tid=[2729]}, 88) = 2729
+2729  rseq(0x7f03d70d9600, 0x21, 0, 0x53053053 <unfinished ...>
+2728  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2729  <... rseq resumed>)               = 0
+2728  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2729  set_robust_list(0x7f03d70d99a0, 24 <unfinished ...>
+2728  mmap(NULL, 266240, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+2729  <... set_robust_list resumed>)    = 0
+2728  <... mmap resumed>)               = 0x7f03d7058000
+2729  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2728  madvise(0x7f03d7058000, 4096, MADV_GUARD_INSTALL <unfinished ...>
+2729  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2728  <... madvise resumed>)            = 0
+2729  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2728  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+2728  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f03d7098ce8, parent_tid=0x7f03d7098990, exit_signal=0, stack=0x7f03d7058000, stack_size=0x3ff80, tls=0x7f03d70986c0} => {parent_tid=[2730]}, 88) = 2730
+2730  rseq(0x7f03d7098600, 0x21, 0, 0x53053053 <unfinished ...>
+2728  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2730  <... rseq resumed>)               = 0
+2728  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2730  set_robust_list(0x7f03d70989a0, 24 <unfinished ...>
+2728  mmap(NULL, 266240, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+2730  <... set_robust_list resumed>)    = 0
+2728  <... mmap resumed>)               = 0x7f03d6dbf000
+2730  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2728  madvise(0x7f03d6dbf000, 4096, MADV_GUARD_INSTALL <unfinished ...>
+2730  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2728  <... madvise resumed>)            = 0
+2730  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2728  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+2728  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f03d6dffce8, parent_tid=0x7f03d6dff990, exit_signal=0, stack=0x7f03d6dbf000, stack_size=0x3ff80, tls=0x7f03d6dff6c0} => {parent_tid=[2731]}, 88) = 2731
+2731  rseq(0x7f03d6dff600, 0x21, 0, 0x53053053 <unfinished ...>
+2728  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2731  <... rseq resumed>)               = 0
+2728  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2731  set_robust_list(0x7f03d6dff9a0, 24 <unfinished ...>
+2728  mmap(NULL, 266240, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+2731  <... set_robust_list resumed>)    = 0
+2728  <... mmap resumed>)               = 0x7f03d6d7e000
+2731  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2728  madvise(0x7f03d6d7e000, 4096, MADV_GUARD_INSTALL <unfinished ...>
+2731  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2728  <... madvise resumed>)            = 0
+2731  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2728  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+2728  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f03d6dbece8, parent_tid=0x7f03d6dbe990, exit_signal=0, stack=0x7f03d6d7e000, stack_size=0x3ff80, tls=0x7f03d6dbe6c0} => {parent_tid=[2732]}, 88) = 2732
+2732  rseq(0x7f03d6dbe600, 0x21, 0, 0x53053053 <unfinished ...>
+2728  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2732  <... rseq resumed>)               = 0
+2728  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2732  set_robust_list(0x7f03d6dbe9a0, 24 <unfinished ...>
+2728  write(1, "PID=", 4 <unfinished ...>
+2732  <... set_robust_list resumed>)    = 0
+2728  <... write resumed>)              = 4
+2732  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2728  getpid( <unfinished ...>
+2732  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2728  <... getpid resumed>)             = 2728
+2732  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2728  write(1, "2728", 4)               = 4
+2728  write(1, "\nWORKERS=", 9)         = 9
+2728  write(1, "4", 1)                  = 1
+2728  write(1, "\n", 1)                 = 1
+2728  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0}, 0x7fffedd03880) = 0
+2728  futex(0x7fffedd03940, FUTEX_WAKE_PRIVATE, 2147483647) = 4
+2732  <... futex resumed>)              = 0
+2731  <... futex resumed>)              = 0
+2730  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 0
+2728  futex(0x7fffedd03970, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2732  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2731  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2730  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2732  <... futex resumed>)              = 0
+2731  <... futex resumed>)              = 0
+2729  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2732  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2731  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2730  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 0
+2730  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2729  futex(0x7fffedd03970, FUTEX_WAKE_PRIVATE, 1) = 1
+2728  <... futex resumed>)              = 0
+2729  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2728  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1) = 0
+2728  futex(0x7fffedd03944, FUTEX_WAKE_PRIVATE, 2147483647) = 4
+2732  <... futex resumed>)              = 0
+2731  <... futex resumed>)              = 0
+2728  futex(0x7fffedd03974, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2732  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2731  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2732  <... futex resumed>)              = 0
+2732  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2731  <... futex resumed>)              = 0
+2730  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 0
+2731  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2730  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2729  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2730  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 0
+2730  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2729  futex(0x7fffedd03974, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2728  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 1
+2728  futex(0x7fffedd038f8, FUTEX_WAIT_PRIVATE, 2, NULL <unfinished ...>
+2729  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2728  <... futex resumed>)              = -1 EAGAIN (Resource temporarily unavailable)
+2729  <... futex resumed>)              = 0
+2728  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2729  futex(0x7fffedd03940, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2728  <... futex resumed>)              = 0
+2728  futex(0x7fffedd03940, FUTEX_WAKE_PRIVATE, 2147483647) = 4
+2732  <... futex resumed>)              = 0
+2731  <... futex resumed>)              = 0
+2730  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 0
+2728  futex(0x7fffedd03970, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2732  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2731  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2730  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2732  <... futex resumed>)              = 0
+2731  <... futex resumed>)              = 0
+2729  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2732  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 4, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2731  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 4, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2730  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 0
+2730  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 4, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2729  futex(0x7fffedd03970, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2728  <... futex resumed>)              = 0
+2729  <... futex resumed>)              = 1
+2728  futex(0x7fffedd038f8, FUTEX_WAIT_PRIVATE, 2, NULL <unfinished ...>
+2729  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2728  <... futex resumed>)              = -1 EAGAIN (Resource temporarily unavailable)
+2729  <... futex resumed>)              = 0
+2728  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2729  futex(0x7fffedd03944, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 4, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2728  <... futex resumed>)              = 0
+2728  futex(0x7fffedd03944, FUTEX_WAKE_PRIVATE, 2147483647) = 4
+2732  <... futex resumed>)              = 0
+2731  <... futex resumed>)              = 0
+2730  <... futex resumed>)              = 0
+2728  futex(0x7f03d70d9ce8, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 2, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2732  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2731  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2729  <... futex resumed>)              = 0
+2732  <... futex resumed>)              = 0
+2731  <... futex resumed>)              = 0
+2730  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2732  rt_sigprocmask(SIG_BLOCK, ~[RT_1] <unfinished ...>
+2731  rt_sigprocmask(SIG_BLOCK, ~[RT_1] <unfinished ...>
+2729  futex(0x7fffedd038f8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+2732  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2731  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2730  <... futex resumed>)              = 0
+2732  madvise(0x7f03d6d7e000, 241664, MADV_DONTNEED <unfinished ...>
+2731  madvise(0x7f03d6dbf000, 241664, MADV_DONTNEED <unfinished ...>
+2729  <... futex resumed>)              = 0
+2732  <... madvise resumed>)            = 0
+2731  <... madvise resumed>)            = 0
+2730  rt_sigprocmask(SIG_BLOCK, ~[RT_1] <unfinished ...>
+2732  exit(0 <unfinished ...>
+2731  exit(0 <unfinished ...>
+2729  rt_sigprocmask(SIG_BLOCK, ~[RT_1] <unfinished ...>
+2732  <... exit resumed>)               = ?
+2731  <... exit resumed>)               = ?
+2730  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2729  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2732  +++ exited with 0 +++
+2731  +++ exited with 0 +++
+2730  madvise(0x7f03d7058000, 241664, MADV_DONTNEED <unfinished ...>
+2729  madvise(0x7f03d7099000, 241664, MADV_DONTNEED <unfinished ...>
+2730  <... madvise resumed>)            = 0
+2729  <... madvise resumed>)            = 0
+2730  exit(0 <unfinished ...>
+2729  exit(0 <unfinished ...>
+2730  <... exit resumed>)               = ?
+2729  <... exit resumed>)               = ?
+2728  <... futex resumed>)              = 0
+2730  +++ exited with 0 +++
+2729  +++ exited with 0 +++
+2728  munmap(0x7f03d70e4000, 64)        = 0
+2728  munmap(0x7f03d70e5000, 32)        = 0
+2728  write(1, "SIZE=", 5)              = 5
+2728  write(1, "7", 1)                  = 1
+2728  write(1, "\nTHREADS=", 9)         = 9
+2728  write(1, "4", 1)                  = 1
+2728  write(1, "\nTIME_NS=", 9)         = 9
+2728  write(1, "1003949156", 10)        = 10
+2728  write(1, "\nOK\n", 4)             = 4
+2728  write(1, "ARRAY=", 6)             = 6
+2728  write(1, "-", 1)                  = 1
+2728  write(1, "2147483648", 10)        = 10
+2728  write(1, " ", 1)                  = 1
+2728  write(1, "-", 1)                  = 1
+2728  write(1, "1", 1)                  = 1
+2728  write(1, " ", 1)                  = 1
+2728  write(1, "0", 1)                  = 1
+2728  write(1, " ", 1)                  = 1
+2728  write(1, "5", 1)                  = 1
+2728  write(1, " ", 1)                  = 1
+2728  write(1, "5", 1)                  = 1
+2728  write(1, " ", 1)                  = 1
+2728  write(1, "9", 1)                  = 1
+2728  write(1, " ", 1)                  = 1
+2728  write(1, "2147483647", 10)        = 10
+2728  write(1, "\n", 1)                 = 1
+2728  munmap(0x7f03d70e6000, 28)        = 0
+2728  munmap(0x7f03d70e7000, 28)        = 0
+2728  exit_group(0)                     = ?
+2728  +++ exited with 0 +++

@@ -128,6 +128,31 @@ GCC 14.2.0. Для каждого из наборов: 1 млн случайны
 о четырёх различных меньших значениях нужно не менее пяти логических CPU.
 Локальные измерения будут отличаться от отчётных.
 
+## Полная трассировка системных вызовов (strace)
+
+Реальные логи Linux-раннера: [GitHub Actions, запуск №1](https://github.com/Hurler77/OSy/actions/runs/51555174264).
+В отчёте на страницах 24–35 — аргументы, фактические возвращаемые значения,
+привязка к исходному коду и полные журналы (61 и 254 строки).
+Трассировка выполнена без временных ключей strace (не -c, -T, -t, -tt).
+
+```sh
+printf '9 -1 5 5 0 -2147483648 2147483647\n' > results/trace_input.txt
+strace -f -s 128 -o results/strace_seq.log ./timsort --size 7 --seq --input --print < results/trace_input.txt > results/trace_seq_output.txt
+strace -f -s 128 -o results/strace_parallel.log ./timsort --size 7 --threads 4 --input --print --observe 1 < results/trace_input.txt > results/trace_parallel_output.txt
+```
+
+- [Лог последовательной версии](results/strace_seq.log)
+- [Лог параллельной версии](results/strace_parallel.log)
+- [Вывод последовательной версии](results/trace_seq_output.txt)
+- [Вывод параллельной версии](results/trace_parallel_output.txt)
+
+В параллельном логе строки 43, 58, 73 и 88 — clone3 с возвращёнными
+TID 2729–2732; pthread_create при успехе возвращает 0, а pthread_t
+записывается через указатель. Строка 107 — пробуждение четырёх потоков
+через futex. Строки 186 и 222 — ожидание завершения потока.
+Пауза --observe 1 нужна для демонстрации; TIME_NS этих запусков
+не используется в измерениях производительности.
+
 ## Файлы
 
 - main.c — параметры, генерация/ввод, таймер, проверка и вывод;
