@@ -1,0 +1,54 @@
+name: Full syscall logs for labs 1, 3 and 4
+on:
+  push:
+    paths:
+      - '.github/workflows/lab-strace.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install strace
+        run: command -v strace || (sudo apt-get update && sudo apt-get install -y strace)
+      - name: Build and collect real syscall logs
+        shell: bash
+        run: |
+          set -euo pipefail
+          for lab in lab1 lab3 lab4; do
+            make -C "$lab"
+            mkdir -p "$lab/results"
+          done
+          for lab in lab1 lab3; do
+            (
+              cd "$lab"
+              printf 'trace-result.txt\n100 2 5\n7 0\n99 1\n' > results/trace_input.txt
+              rc=0
+              strace -f -o results/strace.log ./parent < results/trace_input.txt > results/trace_output.txt 2>&1 || rc=$?
+              test "$rc" -eq 2
+              test "$(cat trace-result.txt)" = 10
+              echo "BEGIN_${lab}_strace"
+              cat results/strace.log
+              echo "END_${lab}_strace"
+            )
+          done
+          (
+            cd lab4
+            printf '1 0 1 0.1\n2 10\n' > results/trace_program1_input.txt
+            printf '2 10\n0\n2 10\n0\n2 10\n' > results/trace_program2_input.txt
+            for n in 1 2; do
+              strace -f -o "results/strace_program$n.log" "./program$n" < "results/trace_program${n}_input.txt" > "results/trace_program${n}_output.txt" 2>&1
+              echo "BEGIN_lab4_program${n}"
+              cat "results/strace_program$n.log"
+              echo "END_lab4_program${n}"
+            done
+          )
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lab-full-strace
+          path: |
+            lab1/results/strace.log
+            lab3/results/strace.log
+            lab4/results/strace_program*.log
