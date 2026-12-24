@@ -68,10 +68,17 @@ make trace
 cat results/strace.log
 ```
 
-На исходной Linux-среде ptrace запрещён. Реальная диагностическая попытка
-сохранена в results/trace_attempt.txt; это не трасса системных вызовов.
-При запуске в Docker Desktop с разрешённым ptrace получается отдельный
-настоящий файл results/strace.log. Сама программа не требует SYS_PTRACE.
+На исходной Linux-среде ptrace запрещён; эта диагностическая попытка
+сохранена в results/trace_attempt.txt. Поэтому трассировка выполнена
+на отдельном Linux-раннере GitHub Actions, где повторно успешно прошли
+8 групп тестов. [Запуск №1 (24.12.2026)](https://github.com/Hurler77/OSy/actions/runs/51551004549)
+содержит полный вывод strace между маркерами TRACE_BEGIN и TRACE_END,
+а артефакт capstone-strace — оригинальный файл.
+[results/strace.log](results/strace.log) — все 92 строки реального лога
+из этого запуска; удалены только внешние временные префиксы GitHub Actions
+(не данные strace). В нём видны обе арены (mmap и munmap по 262144 байта)
+и нормальный exit_group(0). Можешь повторить make trace самостоятельно
+при наличии ptrace; тогда файл будет перезаписан новым логом.
 
 ## Архитектура
 
@@ -169,7 +176,8 @@ https://docs-archive.freebsd.org/44doc/papers/kernmalloc.html
 - results/tests.txt, results/sanitizers.txt — протоколы;
 - results/demo.txt, results/environment.txt, results/symbols.txt — запуск,
   окружение, импортированные символы;
-- results/trace_attempt.txt — диагностика ограничения ptrace.
+- [results/strace.log](results/strace.log) — настоящий журнал системных вызовов из Linux-раннера;
+- results/trace_attempt.txt — диагностика ограничения ptrace в исходной среде.
 
 В исходном эксперименте McKusick–Karels эффективнее для частых малых
 запросов точно подходящего класса, Best Fit экономнее при смешанных и
@@ -186,3 +194,5 @@ https://docs-archive.freebsd.org/44doc/papers/kernmalloc.html
 - test.c — тестирование;
 - analyze.py — внешняя обработка CSV;
 - Makefile — компиляция, тестирование и strace.
+
+- [211_Железняк_Курсовой.pdf](211_Железняк_Курсовой.pdf) — отчёт курсового проекта.
