@@ -1,0 +1,162 @@
+2166  execve("./parent", ["./parent"], 0x7ffc11a4d438 /* 113 vars */) = 0
+2166  brk(NULL)                         = 0x55b713260000
+2166  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f676b6dd000
+2166  access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+2166  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+2166  fstat(3, {st_mode=S_IFREG|0644, st_size=40987, ...}) = 0
+2166  mmap(NULL, 40987, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f676b6d2000
+2166  close(3)                          = 0
+2166  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+2166  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\340\252\2\0\0\0\0\0"..., 832) = 832
+2166  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+2166  fstat(3, {st_mode=S_IFREG|0755, st_size=2206992, ...}) = 0
+2166  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+2166  mmap(NULL, 2252176, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f676b400000
+2166  mmap(0x7f676b428000, 1691648, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7f676b428000
+2166  mmap(0x7f676b5c5000, 319488, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1c5000) = 0x7f676b5c5000
+2166  mmap(0x7f676b613000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x212000) = 0x7f676b613000
+2166  mmap(0x7f676b619000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f676b619000
+2166  close(3)                          = 0
+2166  mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f676b6cf000
+2166  arch_prctl(ARCH_SET_FS, 0x7f676b6cf740) = 0
+2166  set_tid_address(0x7f676b6cfd68)   = 2166
+2166  set_robust_list(0x7f676b6cfa20, 24) = 0
+2166  rseq(0x7f676b6cf680, 0x21, 0, 0x53053053) = 0
+2166  mprotect(0x7f676b613000, 16384, PROT_READ) = 0
+2166  mprotect(0x55b6f1aa5000, 4096, PROT_READ) = 0
+2166  mprotect(0x7f676b721000, 8192, PROT_READ) = 0
+2166  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=16384*1024, rlim_max=RLIM64_INFINITY}) = 0
+2166  getrandom("\xa8\x0f\xe9\xaf\x06\x71\x43\x56", 8, GRND_NONBLOCK) = 8
+2166  munmap(0x7f676b6d2000, 40987)     = 0
+2166  rt_sigaction(SIGINT, {sa_handler=0x55b6f1aa2b30, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f676b447dd0}, NULL, 8) = 0
+2166  rt_sigaction(SIGTERM, {sa_handler=0x55b6f1aa2b30, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f676b447dd0}, NULL, 8) = 0
+2166  rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f676b447dd0}, NULL, 8) = 0
+2166  write(1, "Output file: ", 13)     = 13
+2166  read(0, "trace-result.txt\n100 2 5\n7 0\n99 "..., 4096) = 34
+2166  getpid()                          = 2166
+2166  openat(AT_FDCWD, "/dev/shm/os3_2166_e3f785d8_m", O_RDWR|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC, 0600) = 3
+2166  ftruncate(3, 4112)                = 0
+2166  mmap(NULL, 4112, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0x7f676b6db000
+2166  close(3)                          = 0
+2166  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+2166  mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_DROPPABLE|MAP_ANONYMOUS, -1, 0) = 0x7f676b6da000
+2166  mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f676b6d9000
+2166  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+2166  getrandom("\x66\x24\x88\x75\xb2\xc9\xc5\x5d\xcc\x40\xf5\xa2\xd7\x4a\x62\x5e\x18\x8c\xb4\x6c\x88\xa1\x7e\xbb\x50\x07\x64\x92\x1d\xbf\x92\x89", 32, 0) = 32
+2166  newfstatat(AT_FDCWD, "/dev/shm/sem.4cZvty", 0x7ffead8a5420, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+2166  openat(AT_FDCWD, "/dev/shm/sem.4cZvty", O_RDWR|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC, 0600) = 3
+2166  write(3, "\0\0\0\0\0\0\0\0\200\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 32) = 32
+2166  mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0x7f676b6d8000
+2166  link("/dev/shm/sem.4cZvty", "/dev/shm/sem.os3_2166_e3f785d8_q") = 0
+2166  fstat(3, {st_mode=S_IFREG|0600, st_size=32, ...}) = 0
+2166  brk(NULL)                         = 0x55b713260000
+2166  brk(0x55b713281000)               = 0x55b713281000
+2166  unlink("/dev/shm/sem.4cZvty")     = 0
+2166  close(3)                          = 0
+2166  newfstatat(AT_FDCWD, "/dev/shm/sem.ypzHK3", 0x7ffead8a5420, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+2166  openat(AT_FDCWD, "/dev/shm/sem.ypzHK3", O_RDWR|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC, 0600) = 3
+2166  write(3, "\0\0\0\0\0\0\0\0\200\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 32) = 32
+2166  mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0x7f676b6d7000
+2166  link("/dev/shm/sem.ypzHK3", "/dev/shm/sem.os3_2166_e3f785d8_a") = 0
+2166  fstat(3, {st_mode=S_IFREG|0600, st_size=32, ...}) = 0
+2166  unlink("/dev/shm/sem.ypzHK3")     = 0
+2166  close(3)                          = 0
+2166  write(1, "\nSHM: ", 6)            = 6
+2166  write(1, "/os3_2166_e3f785d8_m", 20) = 20
+2166  write(1, "\nREQ: ", 6)            = 6
+2166  write(1, "/os3_2166_e3f785d8_q", 20) = 20
+2166  write(1, "\nACK: ", 6)            = 6
+2166  write(1, "/os3_2166_e3f785d8_a", 20) = 20
+2166  write(1, "\n", 1)                 = 1
+2166  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+2166  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f676b6cfa10) = 2167
+2167  set_robust_list(0x7f676b6cfa20, 24 <unfinished ...>
+2166  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+2167  <... set_robust_list resumed>)    = 0
+2166  <... rt_sigprocmask resumed>, NULL, 8) = 0
+2166  futex(0x7f676b6d7000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, {tv_sec=1798115362, tv_nsec=910256055}, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2167  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+2167  execve("./child", ["./child", "trace-result.txt", "/os3_2166_e3f785d8_m", "/os3_2166_e3f785d8_q", "/os3_2166_e3f785d8_a"], 0x7ffead8a7c38 /* 113 vars */) = 0
+2167  brk(NULL)                         = 0x56467eaa2000
+2167  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1b7e329000
+2167  access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+2167  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+2167  fstat(3, {st_mode=S_IFREG|0644, st_size=40987, ...}) = 0
+2167  mmap(NULL, 40987, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1b7e31e000
+2167  close(3)                          = 0
+2167  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+2167  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\340\252\2\0\0\0\0\0"..., 832) = 832
+2167  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+2167  fstat(3, {st_mode=S_IFREG|0755, st_size=2206992, ...}) = 0
+2167  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+2167  mmap(NULL, 2252176, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f1b7e000000
+2167  mmap(0x7f1b7e028000, 1691648, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7f1b7e028000
+2167  mmap(0x7f1b7e1c5000, 319488, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1c5000) = 0x7f1b7e1c5000
+2167  mmap(0x7f1b7e213000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x212000) = 0x7f1b7e213000
+2167  mmap(0x7f1b7e219000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f1b7e219000
+2167  close(3)                          = 0
+2167  mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1b7e31b000
+2167  arch_prctl(ARCH_SET_FS, 0x7f1b7e31b740) = 0
+2167  set_tid_address(0x7f1b7e31bd68)   = 2167
+2167  set_robust_list(0x7f1b7e31ba20, 24) = 0
+2167  rseq(0x7f1b7e31b680, 0x21, 0, 0x53053053) = 0
+2167  mprotect(0x7f1b7e213000, 16384, PROT_READ) = 0
+2167  mprotect(0x5646405bf000, 4096, PROT_READ) = 0
+2167  mprotect(0x7f1b7e36d000, 8192, PROT_READ) = 0
+2167  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=16384*1024, rlim_max=RLIM64_INFINITY}) = 0
+2167  getrandom("\x40\xed\x28\xe7\xeb\xdd\x2e\x97", 8, GRND_NONBLOCK) = 8
+2167  munmap(0x7f1b7e31e000, 40987)     = 0
+2167  openat(AT_FDCWD, "/dev/shm/os3_2166_e3f785d8_m", O_RDWR|O_NOFOLLOW|O_CLOEXEC) = 3
+2167  fstat(3, {st_mode=S_IFREG|0600, st_size=4112, ...}) = 0
+2167  mmap(NULL, 4112, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0x7f1b7e327000
+2167  close(3)                          = 0
+2167  openat(AT_FDCWD, "/dev/shm/sem.os3_2166_e3f785d8_q", O_RDWR|O_NOFOLLOW|O_CLOEXEC) = 3
+2167  fstat(3, {st_mode=S_IFREG|0600, st_size=32, ...}) = 0
+2167  brk(NULL)                         = 0x56467eaa2000
+2167  brk(0x56467eac3000)               = 0x56467eac3000
+2167  mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0x7f1b7e326000
+2167  close(3)                          = 0
+2167  openat(AT_FDCWD, "/dev/shm/sem.os3_2166_e3f785d8_a", O_RDWR|O_NOFOLLOW|O_CLOEXEC) = 3
+2167  fstat(3, {st_mode=S_IFREG|0600, st_size=32, ...}) = 0
+2167  mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0x7f1b7e325000
+2167  close(3)                          = 0
+2167  openat(AT_FDCWD, "trace-result.txt", O_WRONLY|O_CREAT|O_TRUNC|O_NONBLOCK, 0644) = 3
+2167  futex(0x7f1b7e325000, FUTEX_WAKE, 1) = 1
+2166  <... futex resumed>)              = 0
+2167  futex(0x7f1b7e326000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2166  futex(0x7f676b6d8000, FUTEX_WAKE, 1 <unfinished ...>
+2167  <... futex resumed>)              = -1 EAGAIN (Resource temporarily unavailable)
+2166  <... futex resumed>)              = 0
+2167  write(3, "10\n", 3 <unfinished ...>
+2166  futex(0x7f676b6d7000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, {tv_sec=1798115362, tv_nsec=912504944}, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2167  <... write resumed>)              = 3
+2167  futex(0x7f1b7e325000, FUTEX_WAKE, 1) = 1
+2166  <... futex resumed>)              = 0
+2167  futex(0x7f1b7e326000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2166  write(1, "OK\n", 3)               = 3
+2166  futex(0x7f676b6d8000, FUTEX_WAKE, 1) = 1
+2167  <... futex resumed>)              = 0
+2166  futex(0x7f676b6d7000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, {tv_sec=1798115362, tv_nsec=912665344}, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+2167  close(3)                          = 0
+2167  futex(0x7f1b7e325000, FUTEX_WAKE, 1) = 1
+2166  <... futex resumed>)              = 0
+2167  munmap(0x7f1b7e327000, 4112 <unfinished ...>
+2166  write(2, "Error: division by zero. Both pr"..., 46 <unfinished ...>
+2167  <... munmap resumed>)             = 0
+2166  <... write resumed>)              = 46
+2167  munmap(0x7f1b7e326000, 32 <unfinished ...>
+2166  wait4(2167 <unfinished ...>
+2167  <... munmap resumed>)             = 0
+2167  munmap(0x7f1b7e325000, 32)        = 0
+2167  exit_group(2)                     = ?
+2167  +++ exited with 2 +++
+2166  <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 2}], 0, NULL) = 2167
+2166  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2167, si_uid=1001, si_status=2, si_utime=0, si_stime=0} ---
+2166  munmap(0x7f676b6db000, 4112)      = 0
+2166  munmap(0x7f676b6d8000, 32)        = 0
+2166  munmap(0x7f676b6d7000, 32)        = 0
+2166  unlink("/dev/shm/sem.os3_2166_e3f785d8_q") = 0
+2166  unlink("/dev/shm/sem.os3_2166_e3f785d8_a") = 0
+2166  unlink("/dev/shm/os3_2166_e3f785d8_m") = 0
+2166  exit_group(2)                     = ?
+2166  +++ exited with 2 +++

@@ -135,6 +135,16 @@ results/program1.txt, results/program2.txt и results/tests.txt.
 В results/numeric.csv — сравнение двух вычислительных методов с аналитическим
 значением интеграла и π. Данные получены реальными вызовами функций библиотек.
 
+## Полная трассировка strace
+
+```sh
+mkdir -p results
+printf '1 0 1 0.1\n2 10\n' | strace -f -o results/strace_program1.log ./program1
+printf '2 10\n0\n2 10\n0\n2 10\n' | strace -f -o results/strace_program2.log ./program2
+```
+
+Полные журналы [program1](results/strace_program1.log) и [program2](results/strace_program2.log) получены на [Linux-раннере GitHub Actions](https://github.com/Hurler77/OSy/actions/runs/51585165940) и включены в PDF отчёт текстом. Команды сохраняют события, а не статистику времени.
+
 ## На macOS через Docker
 
 Из lab4 (Docker Desktop должен быть запущен):

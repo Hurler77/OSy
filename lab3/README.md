@@ -105,15 +105,14 @@ ls -l /dev/shm
 В `results/normal.txt` и `results/zero.txt` — реальные запуски.
 В `results/demo.txt` — снимок /dev/shm во время и после двух пар.
 
-Для получения трассы на Linux, где разрешён ptrace:
+## Полная трассировка strace
 
 ```sh
-printf 'trace.txt\n100 2 5\n7 0\n' |
-  strace -f -e trace=process,openat,ftruncate,mmap,munmap,futex,unlink,close ./parent
+mkdir -p results
+printf 'trace-result.txt\n100 2 5\n7 0\n99 1\n' | strace -f -o results/strace.log ./parent
 ```
 
-В среде проверки strace не разрешён (PTRACE_TRACEME: Operation not permitted).
-Отчёт содержит анализ вызовов по исходному коду, а не вымышленную трассу.
+Ожидаемый код завершения 2 (деление на ноль). Реальный полный журнал [results/strace.log](results/strace.log) получен на [Linux-раннере GitHub Actions](https://github.com/Hurler77/OSy/actions/runs/51585165940) и включён в PDF отчёт текстом. Локальная среда первоначально запрещала ptrace. Ключи статистики и времени не используются.
 
 ## Проверка
 

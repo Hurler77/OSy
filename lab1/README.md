@@ -100,16 +100,14 @@ make test
 Тесты на Python 3 — только внешний проверяющий сценарий, не часть решения.
 Проверены 10 случаев на Linux x86_64 с GCC 14.2.0.
 
-Для просмотра системных вызовов на Linux, где разрешён ptrace:
+## Полная трассировка strace
 
 ```sh
-printf 'trace-result.txt\n100 2 5\n7 0\n99 1\n' |
-  strace -f -e trace=process,pipe,pipe2,dup2,openat,read,write,close,rt_sigaction ./parent
+mkdir -p results
+printf 'trace-result.txt\n100 2 5\n7 0\n99 1\n' | strace -f -o results/strace.log ./parent
 ```
 
-В среде проверки ptrace запрещён, поэтому фактическая трасса strace
-не получена. В отчёте приведён анализ вызовов по исходному коду
-и реальные результаты запуска.
+Ожидаемый код завершения 2 (деление на ноль). Реальный полный журнал [results/strace.log](results/strace.log) получен на [Linux-раннере GitHub Actions](https://github.com/Hurler77/OSy/actions/runs/51585165940) и включён в PDF отчёт текстом. Локальная среда первоначально запрещала ptrace. Ключи статистики и времени не используются.
 
 ## Файлы
 
