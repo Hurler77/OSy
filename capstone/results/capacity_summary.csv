@@ -1,0 +1,9 @@
+workload,algorithm,count,payload_pct,live_block_efficiency_pct
+small64,best_fit,87377,66.663,66.667
+small64,mckusick_karels,130496,99.561,100.000
+small100,best_fit,58251,69.441,69.444
+small100,mckusick_karels,65248,77.782,78.125
+mixed,best_fit,3321,98.289,98.436
+mixed,mckusick_karels,2696,80.379,80.860
+large10000,best_fit,836,99.659,99.681
+large10000,mckusick_karels,679,80.943,81.380

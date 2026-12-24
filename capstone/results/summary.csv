@@ -1,0 +1,7 @@
+workload,algorithm,trials,alloc_ns_per_op,free_ns_per_op,alloc_min,alloc_max,free_min,free_max,peak_payload_pct,live_block_efficiency_pct,cached_pages_after_free
+large10000,best_fit,7,496.969,24.427,364.779,881.783,17.422,45.575,61.035,99.681,0
+large10000,mckusick_karels,7,4166.414,8.931,3686.455,6002.860,7.117,117.899,61.035,81.380,0
+mixed,best_fit,7,1119.932,38.649,717.414,1568.326,22.135,78.031,60.844,98.441,0
+mixed,mckusick_karels,7,460.651,12.066,341.634,649.293,9.612,16.473,60.844,80.810,1230
+small64,best_fit,7,277.135,10.998,255.426,316.907,10.212,49.309,1.562,66.667,0
+small64,mckusick_karels,7,6.863,3.242,6.274,8.366,3.139,39.633,1.562,100.000,64

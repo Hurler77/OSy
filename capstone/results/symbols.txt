@@ -1,0 +1,11 @@
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 w __cxa_finalize@GLIBC_2.2.5
+                 U __errno_location@GLIBC_2.2.5
+                 w __gmon_start__
+                 U __libc_start_main@GLIBC_2.34
+                 U clock_gettime@GLIBC_2.17
+                 U mmap@GLIBC_2.2.5
+                 U munmap@GLIBC_2.2.5
+                 U sysconf@GLIBC_2.2.5
+                 U write@GLIBC_2.2.5

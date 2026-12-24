@@ -1,0 +1,9 @@
+PASS best_fit basic / alignment / payload
+PASS best_fit 15000 random operations / overlap / payload
+PASS best_fit exhaustion / reuse
+PASS mckusick_karels basic / alignment / payload
+PASS mckusick_karels 15000 random operations / overlap / payload
+PASS mckusick_karels exhaustion / reuse
+PASS best_fit best-fit selection / coalescing
+PASS mckusick_karels bins / cutoff / page-run reuse
+8/8 test groups passed

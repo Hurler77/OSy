@@ -1,0 +1,6 @@
+Linux 6.18.64 x86_64
+gcc (Debian 14.2.0-19) 14.2.0
+Page bytes: 4096
+nproc: 9
+model name	: AMD EPYC 9V74 80-Core Processor
+Build: CFLAGS ?= -std=c11 -D_DEFAULT_SOURCE -O2 -fno-builtin -Wall -Wextra -Wpedantic -Werror

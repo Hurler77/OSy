@@ -1,0 +1,35 @@
+name: Capstone allocator validation
+on:
+  push:
+    paths:
+      - 'capstone/allocator.c'
+      - 'capstone/allocator.h'
+      - 'capstone/bench.c'
+      - 'capstone/test.c'
+      - 'capstone/platform.h'
+      - 'capstone/Makefile'
+      - '.github/workflows/capstone-strace.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test
+        working-directory: capstone
+        run: make && make test
+      - name: Install strace
+        run: command -v strace || (sudo apt-get update && sudo apt-get install -y strace)
+      - name: Record actual syscall log
+        working-directory: capstone
+        run: |
+          make trace
+          echo TRACE_BEGIN
+          cat results/strace.log
+          echo TRACE_END
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capstone-strace
+          path: capstone/results/strace.log

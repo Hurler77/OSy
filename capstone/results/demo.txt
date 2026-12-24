@@ -1,0 +1,20 @@
+Algorithm: best_fit
+Mapping arena bytes: 262144
+alloc bytes: 64, live reserved: 96
+alloc bytes: 100, live reserved: 240
+alloc bytes: 8193, live reserved: 8480
+free OK
+free OK
+free OK
+live blocks: 0, cached pages: 0
+Unmapping arena
+Algorithm: mckusick_karels
+Mapping arena bytes: 262144
+alloc bytes: 64, live reserved: 64
+alloc bytes: 100, live reserved: 192
+alloc bytes: 8193, live reserved: 12480
+free OK
+free OK
+free OK
+live blocks: 0, cached pages: 2
+Unmapping arena
