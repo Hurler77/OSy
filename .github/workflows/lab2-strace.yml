@@ -1,0 +1,50 @@
+name: Lab 2 syscall trace
+on:
+  push:
+    paths:
+      - '.github/workflows/lab2-strace.yml'
+      - 'lab2/*.c'
+      - 'lab2/*.h'
+      - 'lab2/Makefile'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify
+        working-directory: lab2
+        run: make && make test
+      - name: Install strace
+        run: command -v strace || (sudo apt-get update && sudo apt-get install -y strace)
+      - name: Record sequential and parallel logs
+        working-directory: lab2
+        run: |
+          set -e
+          mkdir -p results
+          printf '9 -1 5 5 0 -2147483648 2147483647\n' > results/trace_input.txt
+          strace -f -s 128 -o results/strace_seq.log ./timsort --size 7 --seq --input --print < results/trace_input.txt > results/trace_seq_output.txt
+          strace -f -s 128 -o results/strace_parallel.log ./timsort --size 7 --threads 4 --input --print --observe 1 < results/trace_input.txt > results/trace_parallel_output.txt
+          echo SEQ_OUTPUT_BEGIN
+          cat results/trace_seq_output.txt
+          echo SEQ_OUTPUT_END
+          echo PAR_OUTPUT_BEGIN
+          cat results/trace_parallel_output.txt
+          echo PAR_OUTPUT_END
+          echo SEQ_TRACE_BEGIN
+          cat results/strace_seq.log
+          echo SEQ_TRACE_END
+          echo PAR_TRACE_BEGIN
+          cat results/strace_parallel.log
+          echo PAR_TRACE_END
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lab2-strace
+          path: |
+            lab2/results/strace_seq.log
+            lab2/results/strace_parallel.log
+            lab2/results/trace_input.txt
+            lab2/results/trace_seq_output.txt
+            lab2/results/trace_parallel_output.txt
